@@ -1,6 +1,8 @@
 # Simone Mezzabotta
 
-Data analyst based in Bologna, working on data warehousing, ETL pipelines and data quality at [UNI](https://www.uni.com), the Italian standardisation body. Former Blue Book trainee at the European Commission (2024–2025).
+Data analyst based in Bologna, working at [UNI](https://www.uni.com), the Italian standardisation body. Most of my work is business intelligence and reporting. I also do a lot of programming: I automate workflows with n8n, build data catalogues and improve existing procedures.
+
+I previously worked as a data analyst in two international organisations with a public mission: the European Commission in Brussels, as a Blue Book trainee, and the [Basel Institute on Governance](https://baselgovernance.org/) in Switzerland, as an anti-corruption and research intern.
 
 I am interested in public-sector and official statistics: turning administrative and open data into reliable, documented indicators.
 
